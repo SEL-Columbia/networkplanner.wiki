@@ -1,6 +1,5 @@
 ## Dependencies
 - virtualenv: `pip install virtualenv`
-- Scipy: http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/
 - Postgres: `brew install postgres`
 - libspatialindex: http://libspatialindex.github.io/
 
@@ -17,6 +16,12 @@
 - `pip install geojson`
 - `pip install nose`
 - `pip install shapely`
+
+## Scipy
+http://www.lowindata.com/2013/installing-scientific-python-on-mac-os-x/
+
+Copy your brew installed scipy to your venv folder:
+`cp -R /usr/local/Cellar/python/2.7.6/Frameworks/Python.framework/Versions/2.7/lib/python2.7/site-packages/scipy venv/lib/python2.7/site-packages/`
 
 ## GDAL
 - `brew install gdal`
