@@ -27,3 +27,6 @@ Copy your brew installed scipy to your venv folder:
 - `brew install gdal`
 - then in your venv `pip install gdal`
 
+## Matplotlib
+http://stackoverflow.com/questions/12910126/errors-installing-matplotlib-clang
+
