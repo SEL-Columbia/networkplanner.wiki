@@ -1,0 +1,1 @@
+Metric Model is a network planner module that takes a population dataset of a region, along with various global variables such as mean household distance, to compute various electrification variables.
